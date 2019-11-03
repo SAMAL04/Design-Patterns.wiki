@@ -13,3 +13,6 @@ This pattern allows tofind out the new changes and update accordingly to the req
 Example:
 1. App notifications
 2.Subscribe buttons just get us new information 
+
+Singleton Pattern:
+When the DB connection is required for the application, there is a single class will have the connection establishment. And the object of the class will be used everywhere.
